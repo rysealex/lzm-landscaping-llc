@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 export const MobileQuickBar: React.FC = () => {
   return (
     <aside className="mobile-quick-bar" aria-label="Quick contact bar">
-      <a href="tel:+13602865237" className="quick-bar-btn call">
+      <a href="tel:+12533585125" className="quick-bar-btn call">
         <Phone size={18} />
         <span>Call</span>
       </a>

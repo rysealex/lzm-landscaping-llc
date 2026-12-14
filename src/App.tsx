@@ -6,6 +6,7 @@ import Navbar from './navbar';
 import Footer from './footer';
 import HomePage from './pages/HomePage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
+import ContactPage from './pages/ContactPage';
 import MobileQuickBar from './components/MobileQuickBar';
 
 function App() {
@@ -62,7 +63,7 @@ function App() {
           <Route path="/services/:serviceSlug" element={<ServiceDetailPage />} />
           <Route path="/services" element={<Navigate to="/#services" replace />} />
           <Route path="/about" element={<Navigate to="/#about" replace />} />
-          <Route path="/contact" element={<Navigate to="/#contact" replace />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

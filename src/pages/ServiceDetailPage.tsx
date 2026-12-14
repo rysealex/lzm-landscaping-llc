@@ -49,7 +49,7 @@ export const ServiceDetailPage: React.FC = () => {
               <Phone size={18} />
               <span>Call (253) 358-5125</span>
             </a>
-            <Link to="/#contact" className="submit-button estimate-btn">
+            <Link to="/contact" className="submit-button estimate-btn">
               <Calendar size={18} />
               <span>Request Free Estimate</span>
             </Link>

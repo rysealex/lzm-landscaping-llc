@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import Home from '../home';
 import About from '../about';
 import Services from '../services';
-import Contact from '../contact';
 import CallTextBanner from '../components/CallTextBanner';
 
 interface HomePageProps {
@@ -49,11 +48,6 @@ export const HomePage: React.FC<HomePageProps> = ({
           selectedService={selectedService}
           setSelectedService={setSelectedService}
         />
-      </section>
-
-      {/* 5. Contact Section */}
-      <section id="contact">
-        <Contact />
       </section>
     </div>
   );

@@ -1,5 +1,6 @@
 import { Hammer, Leaf, Trash2, Droplets, X, TreePine } from 'lucide-react';
 import { useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import CleanupCarousel from './cleanupCarousel';
 import './App.css';
 
@@ -166,6 +167,7 @@ interface ServicesProps {
 function Services({ selectedService, setSelectedService }: ServicesProps) {
 
   // helper function to get the current service details
+  const navigate = useNavigate();
   const currentService = servicesList.find(service => service.name === selectedService);
 
 	useEffect(() => {
@@ -343,7 +345,16 @@ function Services({ selectedService, setSelectedService }: ServicesProps) {
               <h2>{currentService.name}</h2>
               {/* Use the service description */}
               {currentService.desc}
-              <button className='submit-button' id='home-button' onClick={(e) => handleLinkScroll(e, 'contact')}>Contact Us Today!</button>
+              <button
+                className='submit-button'
+                id='home-button'
+                onClick={() => {
+                  setSelectedService(null);
+                  navigate('/contact');
+                }}
+              >
+                Contact Us Today!
+              </button>
             </div>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import MyCarousel from "./myCarousel";
 import "./App.css";
 
@@ -18,6 +19,8 @@ const handleLinkScroll = (e: React.MouseEvent, sectionId: string) => {
 };
 
 function Home() {
+  const navigate = useNavigate();
+
   return (
     <div className="home-container">
       <div className="home-left-container">
@@ -33,7 +36,7 @@ function Home() {
           <button
             className="submit-button"
             id="home-button"
-            onClick={(e) => handleLinkScroll(e, "contact")}
+            onClick={() => navigate("/contact")}
           >
             Book a free Estimate!
           </button>

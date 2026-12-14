@@ -87,10 +87,7 @@ function Footer() {
             </Link>
           </li>
           <li>
-            <Link
-              to="/#contact"
-              onClick={(e) => handleLinkScroll(e, "contact")}
-            >
+            <Link to="/contact">
               Free Estimates
             </Link>
           </li>

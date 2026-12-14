@@ -2490,6 +2490,10 @@ nav a.active::after {
 /* ==========================================================================
    Dedicated Service Detail Page
    ========================================================================== */
+.contact-page-wrapper {
+  padding-top: 150px;
+}
+
 .service-detail-page {
   padding-top: 150px;
   background: var(--background-color);

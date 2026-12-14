@@ -153,8 +153,11 @@ function Navbar({ openServiceModal }: NavbarProps) {
           </li>
           <li>
             <Link
-              to="/#contact"
-              onClick={(e) => handleLinkScroll(e, "contact")}
+              to="/contact"
+              onClick={() => {
+                setIsMenuOpen(false);
+                setIsServicesOpen(false);
+              }}
             >
               Contact
             </Link>
